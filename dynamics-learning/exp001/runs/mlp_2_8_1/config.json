@@ -1,0 +1,52 @@
+{
+  "epochs": 100,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "device": "cuda",
+  "optimizer": "Adam",
+  "loss": "MSE",
+  "architecture": [
+    2,
+    8,
+    1
+  ],
+  "activation": "ReLU",
+  "torch_version": "2.15.0+cu132",
+  "cuda_version": "13.2",
+  "device_name": "NVIDIA GeForce RTX 5080",
+  "data_path": "/home/caiitong/Yutong Cai/robot-learning-fundamentals/dynamics-learning/exp001/data/velocity_dataset.pt",
+  "data_sha256": "b3637d385324ebef4407de758aff38e88ed118600162a15f46f98cf4cdde6d87",
+  "dataset_metadata": {
+    "num_samples": 10000,
+    "mass": 1.0,
+    "delta_t": 0.1,
+    "force_range": [
+      -10.0,
+      10.0
+    ],
+    "velocity_range": [
+      -10.0,
+      10.0
+    ],
+    "seed": 42,
+    "input_columns": [
+      "force",
+      "velocity"
+    ],
+    "target_columns": [
+      "next_velocity"
+    ],
+    "input_units": [
+      "N",
+      "m/s"
+    ],
+    "target_units": [
+      "m/s"
+    ],
+    "formula": "next_velocity = velocity + (force / mass) * delta_t",
+    "sampling": "independent uniform samples; no observation noise",
+    "dtype": "float32",
+    "torch_version": "2.15.0+cu132"
+  }
+}

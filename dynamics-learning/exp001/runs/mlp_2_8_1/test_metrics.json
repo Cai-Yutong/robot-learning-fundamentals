@@ -1,0 +1,21 @@
+{
+  "test_samples": 1000,
+  "checkpoint_epoch": 100,
+  "checkpoint_validation_mse": 9.537232300499454e-05,
+  "test_mse": 0.000103786518861261,
+  "test_rmse": 0.0101875668764068,
+  "test_mae": 0.005837578237056732,
+  "test_max_absolute_error": 0.06633472442626953,
+  "test_r2": 0.9999969289910293,
+  "units": {
+    "mse": "(m/s)^2",
+    "rmse_mae_max_error": "m/s",
+    "r2": "dimensionless"
+  },
+  "device": "cuda",
+  "torch_version": "2.15.0+cu132",
+  "checkpoint_path": "/home/caiitong/Yutong Cai/robot-learning-fundamentals/dynamics-learning/exp001/runs/mlp_2_8_1/best_model.pt",
+  "checkpoint_sha256": "9f43502ff24e2686d0adf990dfe0eb19332a8d9686fdd345ed6c2d1c8ed7e006",
+  "data_sha256": "b3637d385324ebef4407de758aff38e88ed118600162a15f46f98cf4cdde6d87",
+  "split_sha256": "dfb7ee2680ca7e47e0fc4b80a5303b0bd7194451e2c9d0b5d72a3b1f03ea6406"
+}
